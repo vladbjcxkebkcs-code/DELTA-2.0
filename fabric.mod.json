@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "delta",
+  "version": "${version}",
+  "name": "DELTA 2.0",
+  "description": "Minimalistic PvP client for Minecraft 1.21.11",
+  "authors": [
+    "DELTA Team"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.delta.client.DeltaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
