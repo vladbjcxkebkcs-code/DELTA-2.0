@@ -1,0 +1,15 @@
+pluginManagement {
+    repositories {
+        maven {
+            url = 'https://maven.fabricmc.net/'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id 'fabric-loom' version '1.14.10'
+}
+
+rootProject.name = 'DELTA-2.0'
